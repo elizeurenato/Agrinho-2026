@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroViva - Sustentabilidade e Força no Campo</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        agroDark: '#0B3C26',  // Verde escuro forte
+                        agroLive: '#10B981',  // Verde sustentável vivo
+                        agroNeon: '#22C55E',  // Detalhes bem destacados
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+
+    <nav class="bg-agroDark text-white p-4 sticky top-0 z-50 shadow-md">
+        <div class="container mx-auto flex justify-between items-center">
+            <div class="text-2xl font-bold tracking-wider">
+                AGRO<span class="text-agroNeon">VIVA</span>
+            </div>
+            <div class="space-x-6 hidden md:flex">
+                <a href="#inicio" class="hover:text-agroNeon transition">Início</a>
+                <a href="#pilares" class="hover:text-agroNeon transition">Sustentabilidade</a>
+                <a href="#tecnologia" class="hover:text-agroNeon transition">Tecnologia</a>
+                <a href="#contato" class="bg-agroNeon text-agroDark font-bold px-4 py-2 rounded shadow hover:bg-white transition">Fale Conosco</a>
+            </div>
+        </div>
+    </nav>
+
+    <header id="inicio" class="relative bg-agroDark text-white py-24 px-4 overflow-hidden">
+        <div class="absolute inset-0 opacity-20 bg-[url('https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=1200&q=80')] bg-cover bg-center"></div>
+        <div class="container mx-auto text-center relative z-10 max-w-3xl">
+            <span class="bg-agroNeon/20 text-agroNeon border border-agroNeon px-3 py-1 rounded-full text-sm font-semibold uppercase tracking-wider">O Futuro da Terra</span>
+            <h1 class="text-4xl md:text-6xl font-extrabold mt-6 mb-4 leading-tight">
+                Produção Máxima com <span class="underline decoration-agroNeon decoration-4">Impacto Mínimo</span>
+            </h1>
+            <p class="text-xl text-gray-300 mb-8">
+                Unimos a força bruta do agronegócio brasileiro com as práticas mais avançadas de preservação ambiental e regeneração do solo.
+            </p>
+            <a href="#pilares" class="bg-agroNeon text-agroDark font-extrabold text-lg px-8 py-4 rounded-lg shadow-lg hover:scale-105 transition transform inline-block">
+                Conheça Nossas Soluções
+            </a>
+        </div>
+    </header>
+
+    <section id="pilares" class="py-20 px-4 container mx-auto">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl md:text-4xl font-bold text-agroDark">Nossos Pilares Sustentáveis</h2>
+            <div class="h-1 w-20 bg-agroNeon mx-auto mt-4 rounded"></div>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="bg-white p-8 rounded-xl shadow-md border-t-4 border-agroNeon hover:shadow-xl transition">
+                <div class="text-agroNeon text-4xl mb-4">🌱</div>
+                <h3 class="text-xl font-bold text-agroDark mb-2">Carbono Neutro</h3>
+                <p class="text-gray-600">Práticas de plantio direto e integração lavoura-pecuária-floresta que sequestram mais carbono do que emitem.</p>
+            </div>
+            <div class="bg-white p-8 rounded-xl shadow-md border-t-4 border-agroNeon hover:shadow-xl transition">
+                <div class="text-agroNeon text-4xl mb-4">💧</div>
+                <h3 class="text-xl font-bold text-agroDark mb-2">Gestão Hídrica</h3>
+                <p class="text-gray-600">Sistemas de irrigação inteligente controlados por IA, reduzindo o desperdício de água em até 40%.</p>
+            </div>
+            <div class="bg-white p-8 rounded-xl shadow-md border-t-4 border-agroNeon hover:shadow-xl transition">
+                <div class="text-agroNeon text-4xl mb-4">🛡️</div>
+                <h3 class="text-xl font-bold text-agroDark mb-2">Defesa Biológica</h3>
+                <p class="text-gray-600">Uso prioritário de bioinsumos e controle natural de pragas, protegendo a biodiversidade local.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="tecnologia" class="bg-gray-900 text-white py-16 px-4">
+        <div class="container mx-auto grid md:grid-cols-2 gap-12 items-center">
+            <div>
+                <span class="text-agroNeon font-bold tracking-widest uppercase text-sm">Tecnologia de Ponta</span>
+                <h2 class="text-3xl md:text-4xl font-bold mt-2 mb-6">A força do campo medida em dados precisos</h2>
+                <p class="text-gray-400 mb-6">
+                    Monitoramos cada hectare em tempo real. Nossa plataforma cruza dados de satélite com sensores de solo para garantir eficiência máxima.
+                </p>
+                <ul class="space-y-3">
+                    <li class="flex items-center"><span class="text-agroNeon mr-2">✔</span> Monitoramento via satélite 24/7</li>
+                    <li class="flex items-center"><span class="text-agroNeon mr-2">✔</span> Análise de solo automatizada</li>
+                    <li class="flex items-center"><span class="text-agroNeon mr-2">✔</span> Rastreabilidade total da semente ao porto</li>
+                </ul>
+            </div>
+            <div class="bg-agroDark p-8 rounded-2xl border border-agroNeon/30 relative">
+                <div class="absolute -top-3 -right-3 bg-agroNeon text-agroDark text-xs font-bold px-3 py-1 rounded-full uppercase">
+                    Live Data
+                </div>
+                <h3 class="text-xl font-bold mb-4 flex items-center gap-2">
+                    <span class="w-3 h-3 rounded-full bg-agroNeon animate-pulse"></span> Desempenho Sustentável 2026
+                </h3>
+                <div class="space-y-4">
+                    <div>
+                        <div class="flex justify-between text-sm mb-1"><span>Preservação de Matas Nativas</span><span class="text-agroNeon font-bold">35%</span></div>
+                        <div class="w-full bg-gray-700 h-2 rounded"><div class="bg-agroNeon h-2 rounded" style="width: 35%"></div></div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between text-sm mb-1"><span>Uso de Energia Renovável</span><span class="text-agroNeon font-bold">85%</span></div>
+                        <div class="w-full bg-gray-700 h-2 rounded"><div class="bg-agroNeon h-2 rounded" style="width: 85%"></div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contato" class="bg-agroDark text-white py-8 px-4 border-t border-agroNeon/20">
+        <div class="container mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
+            <div>
+                <p class="text-lg font-bold">AGRO<span class="text-agroNeon">VIVA</span></p>
+                <p class="text-sm text-gray-400">Transformando força em sustentabilidade de ponta a ponta.</p>
+            </div>
+            <div class="text-sm text-gray-400">
+                &copy; 2026 AgroViva. Todos os direitos reservados.
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
